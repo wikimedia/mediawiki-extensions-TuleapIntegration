@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"tuleapintegration-desc": "میڈیاوکی کوں Tuleap اِچ ضم کریندے",
+	"tuleap-login-error": "داخل تھیوݨ دی غلطی",
+	"tuleap-login-error-desc": "Tuleap دے خلاف تصدیق کرݨ دی کوشش ویلے غلطی تھئی۔ مہربانی کرکے Tuleap منتظم نال رابطہ کرو۔",
+	"tuleap-login-button": "Tuleap ورت کے داخل تھیوو",
+	"tuleap-no-access": "رسائی توں انکار"
+}
